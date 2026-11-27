@@ -3,6 +3,11 @@
 A Machine Learning and Natural Language Processing (NLP) project that detects spam and legitimate emails using TF-IDF and LinearSVC.
 
 The project includes a professional Streamlit dashboard for single email scanning, bulk email analysis, prediction analytics, prediction history, and model information.
+## 🌐 Live Demo
+
+Try the application here:
+
+[ Launch MailGuard AI](https://spam-email-detector-pmsg3ym3hcmabk8ppy86jm.streamlit.app/)
 
 ##  Features
 
